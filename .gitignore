@@ -1,0 +1,80 @@
+#################################
+# OS / Editor
+#################################
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+#################################
+# Python / FastAPI
+#################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.env.*
+.venv/
+venv/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+.cache/
+
+#################################
+# FastAPI runtime
+#################################
+*.log
+logs/
+uvicorn.log
+
+#################################
+# React / Node
+#################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+#################################
+# React Build Outputs
+#################################
+build/
+dist/
+out/
+
+#################################
+# Vite
+#################################
+.vite/
+
+#################################
+# Environment files
+#################################
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+#################################
+# Testing
+#################################
+coverage/
+*.lcov
+
+#################################
+# Misc
+#################################
+*.sqlite3
+*.db
+uploads/
+tmp/
