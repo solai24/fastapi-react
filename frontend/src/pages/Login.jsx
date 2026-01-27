@@ -36,6 +36,9 @@ export default function Login() {
       <p style={{ marginTop: "10px" }}>
         <Link to="/forgot-password">Forgot password?</Link>
       </p>
+      <button onClick={() => window.location.href="http://localhost:8000/auth/login/google"}>
+        Login with Google
+      </button>
     </div>
   );
 }

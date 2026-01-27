@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose
+pydantic[email]
+authlib
+httpx
+python-multipart
+python-dotenv
+authlib
+itsdangerous
