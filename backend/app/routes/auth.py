@@ -11,9 +11,9 @@ router = APIRouter()
 
 @router.post("/register")
 def register(data: RegisterSchema, db: Session = Depends(get_db)):
+    return data
     if db.query(User).filter(User.email == data.email).first():
         raise HTTPException(400, "Email already exists")
-
     user = User(
         email=data.email,
         password=hash_password(data.password)
