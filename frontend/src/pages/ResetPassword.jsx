@@ -9,7 +9,7 @@ export default function ResetPassword() {
     e.preventDefault();
 
     try {
-      await API.post("/reset-password", {
+      await API.post("/api/v1/auth/reset-password", {
         token,
         new_password: e.target.password.value,
       });

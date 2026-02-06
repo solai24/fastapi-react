@@ -20,7 +20,7 @@ function FileUpload() {
 
     try {
       const res = await axios.post(
-        "http://localhost:8000/upload",
+        "http://localhost:8000/api/v1/media/upload",
         formData,
         {
           headers: {

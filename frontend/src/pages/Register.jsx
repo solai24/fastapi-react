@@ -12,7 +12,7 @@ export default function Register() {
     };
 
     try {
-      await API.post("/register", data);
+      await API.post("/api/v1/auth/register", data);
       alert("Registration successful");
       navigate("/login");
     } catch (err) {

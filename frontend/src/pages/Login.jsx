@@ -10,7 +10,7 @@ export default function Login() {
     e.preventDefault();
 
     try {
-      const res = await API.post("/login", {
+      const res = await API.post("/api/v1/auth/login", {
         email: e.target.email.value,
         password: e.target.password.value,
       });
@@ -36,7 +36,7 @@ export default function Login() {
       <p style={{ marginTop: "10px" }}>
         <Link to="/forgot-password">Forgot password?</Link>
       </p>
-      <button onClick={() => window.location.href="http://localhost:8000/auth/login/google"}>
+      <button onClick={() => window.location.href = "http://localhost:8000/api/v1/auth/login/google"}>
         Login with Google
       </button>
     </div>

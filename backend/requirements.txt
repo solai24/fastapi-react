@@ -10,3 +10,7 @@ python-multipart
 python-dotenv
 authlib
 itsdangerous
+alembic
+psycopg2-binary
+pydantic-settings
+pymysql

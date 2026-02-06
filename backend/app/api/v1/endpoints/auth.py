@@ -1,17 +1,17 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from jose import jwt
-from ..schemas import RegisterSchema, LoginSchema, ResetPasswordSchema
-from ..models import User
-from ..deps import get_db
-from ..auth.password import hash_password, verify_password
-from ..auth.jwt import create_access_token, SECRET_KEY, ALGORITHM
+from app.schemas.user import RegisterSchema, LoginSchema, ResetPasswordSchema
+from app.models.user import User
+from app.utils.deps import get_db
+from app.auth.password import hash_password, verify_password
+from app.auth.jwt import create_access_token, SECRET_KEY, ALGORITHM
 
 router = APIRouter()
 
 @router.post("/register")
 def register(data: RegisterSchema, db: Session = Depends(get_db)):
-    return data
+    # return data
     if db.query(User).filter(User.email == data.email).first():
         raise HTTPException(400, "Email already exists")
     user = User(

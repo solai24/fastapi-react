@@ -5,7 +5,7 @@ export default function ForgotPassword() {
     e.preventDefault();
 
     try {
-      await API.post("/forgot-password", {
+      await API.post("/api/v1/auth/forgot-password", {
         email: e.target.email.value,
       });
       alert("Reset link sent to email");
