@@ -39,7 +39,7 @@ function FileUpload() {
       <h2>Upload Audio / Video / PDF / DOC</h2>
       <input type="file" onChange={handleFileChange} />
       <br /><br />
-      <button onClick={handleUpload}>Upload</button>
+      <button onClick={handleUpload} className="px-4 py-2 rounded-xl bg-black text-white">Upload</button>
       <p>{message}</p>
     </div>
   );
